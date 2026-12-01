@@ -1,0 +1,5 @@
+# Runtime logs and temporary files
+*.txt
+*.log
+missing_urls.txt
+test_*
