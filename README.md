@@ -1,6 +1,6 @@
 # YouTube Playlist Phone Sync
 
-A personal Windows automation tool I made for myself to automatically download new tracks from my YouTube playlist and stage them for syncing to my phone.
+A personal Windows automation tool I made for myself Using Google Antigravity to automatically download new tracks from my YouTube playlist and stage them for syncing to my phone.
 
 ## How It Works
 
